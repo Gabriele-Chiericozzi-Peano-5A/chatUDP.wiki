@@ -1,8 +1,20 @@
-Modifica del punto 1:
+Prima di tutto bisogna creare la connessione tra client-server, tutto questo si fa creando un socket: 
+DatagramSocket nomeCheSiVuoleDareAlSocket = new DatagramSocket();
+Nel server, il Socket, serve per tenersi in ascolto di un messaggio, poi bisogna passargli la porta dove rimanere.
+Nel client, bisogna sempre creare il Socket e bisogna specificare l'IP del server, la sua porta
+Successivamente bisogna creare un pacchetto: DatagramPacket nomeCheSiVuoleDareAlPacket = new DatagramPacket(), per far sì che il sistema operativo sappia dove mettere il pacchetto in memoria.
 
+Per inviare il pacchetto si usa Socket.send(...);
+dopo l'invio del pacchetto si deve fare un Socket.receive(...), per mettere il client in ascolto. 
+
+Modifica del punto 1:
 Inizialmente ho dovuto capire in quale classe aggiungere il codice.
 Dopo varie prove, ho capito, grazie ad un'esempio del professore, che la classe da modificare era quella dell'invio del messaggio, SendUSerInputoServer.
 Per prima cosa si è dovuta aggiungere una variabile user_name, di tipo stringa, per permettere all'utente di inserire il suo personale nome utente, con un System.out, assieme ad un System.in, per prelevare il valore inserito e poi visualizzarlo con il messaggio, sempre con un System.out. Per separare i due output, ho aggiunto ":".
 L'output finale verrà, user_name: messaggio inserito.
 
-`AGGIUNGERE LA TEORIA`
+Modifica del punto 3:
+Per capire come far mandare gli ultimi 10 messaggi al server ad un client che si è appena,  ho dovuto leggere il codice un paio di volte e capire che punto specifico modificare. 
+Ho creato un ArrayList, ArrayList<String> nomeDellaVariabile = new ArrayList<String>(); per salvare i messaggi inviati in una variabile e tramite un for(int i = 0; nomeDellaVariabile <=10; i++){e dentro le parentesi il codice di invio dei messaggi.}
+
+
