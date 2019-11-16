@@ -14,7 +14,8 @@ Per prima cosa si è dovuta aggiungere una variabile user_name, di tipo stringa,
 L'output finale verrà, user_name: messaggio inserito.
 
 Modifica del punto 3:
-Per capire come far mandare gli ultimi 10 messaggi al server ad un client che si è appena,  ho dovuto leggere il codice un paio di volte e capire che punto specifico modificare. 
-Ho creato un ArrayList, ArrayList<String> nomeDellaVariabile = new ArrayList<String>(); per salvare i messaggi inviati in una variabile e tramite un for(int i = 0; nomeDellaVariabile <=10; i++){e dentro le parentesi il codice di invio dei messaggi.}
+Per capire come far mandare gli ultimi 10 messaggi al server ad un client che si è appena colleggato, ho dovuto leggere il codice un paio di volte e trovare il punto specifico da modificare. 
+Ho creato un ArrayList, ArrayList<String> nomeDellaVariabile = new ArrayList<String>(); per salvare i messaggi inviati in e tramite un for(int i = 0; nomeDellaVariabile <=10; i++){e dentro le parentesi il codice di invio dei messaggi.} il server manda gli ultimi 10 messaggi al nuovo client.
+Come condizione c'è il minore di 10, perchè non è detto che i messaggi siano per forza 10 o più, quindi nel caso fossero di meno, li manda tutti.
 
 
