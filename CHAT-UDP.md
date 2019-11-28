@@ -1,5 +1,6 @@
 Prima di tutto bisogna creare la connessione tra client-server, tutto questo si fa creando un socket: 
 DatagramSocket nomeCheSiVuoleDareAlSocket = new DatagramSocket();
+Un Socket 
 Nel server, il Socket, serve per tenersi in ascolto di un messaggio, poi bisogna passargli la porta dove rimanere.
 Nel client, bisogna sempre creare il Socket e bisogna specificare l'IP del server, la sua porta
 Successivamente bisogna creare un pacchetto: DatagramPacket nomeCheSiVuoleDareAlPacket = new DatagramPacket(), per far sì che il sistema operativo sappia dove mettere il pacchetto in memoria.
