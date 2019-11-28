@@ -6,10 +6,10 @@ Il Socket è un canale di comunicazione che permette di inviare e ricevere dati 
 Nel server, il Socket, serve per tenersi in ascolto di eventuali messaggi da parte di un Client e bisogna passargli la porta su cui rimanere in ascolto, DatagramSocket nomeCheSiVuoleDareAlSocket = new DatagramSocket(porta);
 Nel client, invece, si può omettere la porta, DatagramSocket nomeCheSiVuoleDareAlSocket = new DatagramSocket();
 
-Successivamente bisogna creare un pacchetto: DatagramPacket nomeCheSiVuoleDareAlPacket = new DatagramPacket(), che verrà mandato dal Client. 
-
+Successivamente bisogna creare un pacchetto: DatagramPacket nomeCheSiVuoleDareAlPacket = new DatagramPacket(), che verrà mandato dal Client. Nel DatagramPacket bisogna passargli come parametri la porta, l'indirizzo, il buffer e la sua lunghezza.
 Per inviare il pacchetto si usa Socket.send(...);
-dopo l'invio del pacchetto si deve fare un Socket.receive(...), per mettere il client in ascolto. 
+
+Dopo l'invio del pacchetto si deve fare un Socket.receive(...), per mettere al clinet di rimanere in ascolto della risposta del server. Dopo di ciò la connessione viene interrotta e il socket si chiude. 
 
 ***
 
