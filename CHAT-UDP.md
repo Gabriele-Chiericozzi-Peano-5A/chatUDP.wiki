@@ -1,9 +1,12 @@
 Prima di tutto bisogna creare la connessione tra client-server, tutto questo si fa creando un socket: 
 DatagramSocket nomeCheSiVuoleDareAlSocket = new DatagramSocket();
-Un Socket 
-Nel server, il Socket, serve per tenersi in ascolto di un messaggio, poi bisogna passargli la porta dove rimanere.
-Nel client, bisogna sempre creare il Socket e bisogna specificare l'IP del server, la sua porta
-Successivamente bisogna creare un pacchetto: DatagramPacket nomeCheSiVuoleDareAlPacket = new DatagramPacket(), per far sì che il sistema operativo sappia dove mettere il pacchetto in memoria.
+
+Il Socket è un canale di comunicazione che permette di inviare e ricevere dati tra due o più host. Questo è possibile attraverso una coppia (IP,PORTA).
+
+Nel server, il Socket, serve per tenersi in ascolto di eventuali messaggi da parte di un Client e bisogna passargli la porta su cui rimanere in ascolto, DatagramSocket nomeCheSiVuoleDareAlSocket = new DatagramSocket(porta);
+Nel client, invece, si può omettere la porta, DatagramSocket nomeCheSiVuoleDareAlSocket = new DatagramSocket();
+
+Successivamente bisogna creare un pacchetto: DatagramPacket nomeCheSiVuoleDareAlPacket = new DatagramPacket(), che verrà mandato dal Client. 
 
 Per inviare il pacchetto si usa Socket.send(...);
 dopo l'invio del pacchetto si deve fare un Socket.receive(...), per mettere il client in ascolto. 
